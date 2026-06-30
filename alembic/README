@@ -1,0 +1,9 @@
+Async Alembic migration environment.
+
+Generate a new migration after changing models:
+    alembic revision --autogenerate -m "describe change"
+
+Apply migrations:
+    alembic upgrade head
+
+The database URL is read from src/core/config.py (loaded from .env).
